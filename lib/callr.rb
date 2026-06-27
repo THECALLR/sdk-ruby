@@ -9,6 +9,7 @@ require 'json'
 SDK_VERSION = "1.2.0"
 
 module CALLR
+  # @deprecated Deprecated: this SDK targets the legacy Callr JSON-RPC API (v1), which will be shut down on 2027-06-30. Migrate to the Callr REST API v2: https://docs.callr.com/reference/migrating-from-json-rpc-v1
   class Api
     @login = nil
     @password = nil
